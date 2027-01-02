@@ -247,3 +247,4 @@ Each row is one `postMandate` call. The `commitment` is the on-chain
 | 212 | 5995945 | 12453735 | `0x874c5f2b…42410d25` | `0x7a1b2973…ecaaa0a1` | Posted | [tx](https://sepolia.etherscan.io/tx/0x2b90cec4704fd199e87a23921bea4e75bec8a0630852f1e87f0d64c37a62455f) |
 | 213 | 5996107 | 12457329 | `0x874c5f2b…42410d25` | `0x7a1b2973…ecaaa0a1` | Settled (→ #212) | [tx](https://sepolia.etherscan.io/tx/0x2b833bbf0299a6b7e816555741e6ed2eaaf196ff07bc615aa5b98342297e6348) |
 | 214 | 5996227 | 12459972 | `0xdb9a987f…c742ada8` | `0xa583fd66…9f7333ae` | Posted | [tx](https://sepolia.etherscan.io/tx/0x6dfc33b4922f312e6b3b358dfabfe61bcf728b9c3bbdc2c1a17fb0d1bb02d8df) |
+| 215 | 5996320 | 12462028 | `0x8c651376…c1fc77d2` | `0xa982c426…0445c737` | Posted | [tx](https://sepolia.etherscan.io/tx/0x72942cf7552e2c41b5ee9e93264b6e7644803ad0cddeebfe5e2258eab0910675) |
